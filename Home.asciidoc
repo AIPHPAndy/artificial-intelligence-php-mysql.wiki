@@ -1,3 +1,5 @@
 Welcome to the artificial-intelligence-php-mysql wiki!
 Is running online now...
 http://gkrug.mypressonline.com/cgi/artificial-intelligence-php-mysql-master/index.php
+
+The sql dump is coming soon.
